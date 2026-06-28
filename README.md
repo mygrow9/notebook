@@ -1,3 +1,4 @@
+
 # 車牌辨識張數月報表 GitHub Pages 網頁
 
 這是一個純靜態網頁，可以直接放到 GitHub Pages。資料只在瀏覽器內處理，不會上傳到伺服器。
@@ -33,3 +34,7 @@
 ```bash
 node --test tests/*.test.js
 ```
+=======
+# notebook
+放在公司筆電
+>>>>>>> cb11df9b1398292056d7e794d3a93b2c58a6cdf1
